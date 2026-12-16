@@ -1,7 +1,7 @@
 name: planflow
 description: 跨平台四维计划清单软件（日/周/月/学期），Local-First 本地优先存储，内置 WebDAV 双端自动增量同步。
 publish_to: 'none'
-version: 1.5.2+10
+version: 1.5.3+11
 
 environment:
   sdk: '>=3.3.0 <4.0.0'

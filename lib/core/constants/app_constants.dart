@@ -4,7 +4,7 @@ class AppConstants {
 
   static const String appName = 'PlanFlow';
   static const String appSubtitle = '四维计划清单';
-  static const String appVersion = '1.5.2';
+  static const String appVersion = '1.5.3';
 
   /// 桌面端与移动端响应式断点（宽度 >= 840px 使用桌面侧边栏与多栏布局）
   static const double desktopBreakpoint = 840.0;

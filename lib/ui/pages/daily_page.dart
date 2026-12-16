@@ -220,7 +220,6 @@ class _DailyPageState extends State<DailyPage> {
     DateTime date,
   ) {
     final theme = Theme.of(context);
-    final isToday = AppDateUtils.isSameDay(date, AppDateUtils.today());
 
     return Row(
       children: <Widget>[
@@ -246,13 +245,7 @@ class _DailyPageState extends State<DailyPage> {
             ),
           ),
         ),
-        if (!isToday) ...<Widget>[
-          TextButton(
-            onPressed: () => provider.setSelectedDailyDate(AppDateUtils.today()),
-            child: const Text('今天'),
-          ),
-          const SizedBox(width: 4),
-        ],
+        const SizedBox(width: 8),
         IconButton.filledTonal(
           tooltip: '后一天',
           icon: const Icon(Icons.chevron_right_rounded),
